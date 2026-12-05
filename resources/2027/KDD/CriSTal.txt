@@ -1,0 +1,6 @@
+@inproceedings{lee2027cristal,
+  title={CriSTal: Conditional Spatial Evidence Retrieval for Accurate Spatio-Temporal Forecasting},
+  author={Lee, SeungJoo and Park, Yong-chan and Lee, Jeongyoung and Kang, U},
+  booktitle={Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 1},
+  year={2027}
+}
