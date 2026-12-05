@@ -1,1 +1,6 @@
-.
+@inproceedings{park2027morphlam,
+  title={MorphLaM: Morphable Latent Masking for Compact Tensor Factorization},
+  author={Park, Yong-chan and Lee, SeungJoo and Lee, Jeongyoung and Kang, U},
+  booktitle={Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 1},
+  year={2027}
+}
